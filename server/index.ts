@@ -26,8 +26,9 @@ const allowedOrigins = process.env.FRONTEND_URL
       'http://localhost:8081',
       'http://127.0.0.1:8080',
       'http://127.0.0.1:8081',
-      'https://think-explore-unite.vercel.app',
-      'https://think-explore-unite.onrender.com/api'
+      'https://think-search-seven.vercel.app',
+      'https://think-search-git-main-prasanth-exe.vercel.app/',
+      'think-search-f82kuwgpu-prasanth-exe.vercel.app/',
     ];
 
 app.use(cors({
